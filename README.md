@@ -4,10 +4,12 @@ Programming projects for the **Operating System Concepts** course (ENCS3390), Fa
 
 ## Projects
 
-| # | Project | Language | Folder |
-|---|---------|----------|--------|
-| 1 | Multithreaded Matrix Multiplication with Performance Analysis | Java | [`project1-matrix-multiplication`](project1-matrix-multiplication/) |
-| 2 | To be added | – | [`project2`](project2/) |
+| # | Project | Folder |
+|---|---------|--------|
+| 1 | Multithreaded Matrix Multiplication with Performance Analysis (Java) | [`First project`](First%20project/) |
+| 2 | Banker's Algorithm for Deadlock Avoidance | [`Second Project`](Second%20Project/) |
+
+Each project folder has its own README with build and run instructions.
 
 ## Repository Structure
 
@@ -15,18 +17,17 @@ Programming projects for the **Operating System Concepts** course (ENCS3390), Fa
 .
 ├── README.md
 ├── .gitignore
-├── project1-matrix-multiplication/
+├── First project/
 │   ├── README.md
 │   ├── part1_baseline_rows/
 │   ├── part2_columns_blocks/
 │   └── report/
-└── project2/
-    └── README.md
+└── Second Project/
+    ├── README.md
+    ├── <source code>
+    └── report/
 ```
-
-Each project folder has its own README with build and run instructions.
 
 ## Authors
 - **Beesan Abutouq** – 1230819
 - **Bayan Badwan** – 1230683
-- 
