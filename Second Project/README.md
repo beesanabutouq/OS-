@@ -94,7 +94,7 @@ P4        4 3 3 3    0 0 0 0      4 3 3 3
 4. Invalid resource release
 5. Multiple sequential requests and releases
 
-The full test cases with screenshots are in the [project report](report/project2.pdf).
+The full test cases with screenshots are in the [project report](project2.pdf).
 
 ## Authors
 - **Bayan Badwan** – 1230683
