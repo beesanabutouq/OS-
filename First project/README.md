@@ -74,7 +74,7 @@ Measured on an Intel Core i5-7200U (2 physical cores / 4 logical), 8 GB RAM, Win
 - **Row-wise** gives moderate, stable speedups thanks to Java's row-major array layout.
 - On small matrices, thread creation and context-switching overhead limit the gains; going beyond the number of physical cores brings little benefit.
 
-The full methodology, tables and discussion are in the [project report](report/OS_project%20.pdf).
+The full methodology, tables and discussion are in the [project report](OS_project%20.pdf).
 
 ## Notes
 - Part 1 uses `int` matrices (values 0–9); Part 2 uses `double` matrices.
